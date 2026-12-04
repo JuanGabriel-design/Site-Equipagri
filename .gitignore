@@ -1,0 +1,9 @@
+# Configuração local do Claude e editores
+.claude/
+.vscode/
+.design-inspect.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
