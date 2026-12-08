@@ -2,7 +2,7 @@
   const WA_NUMBER = "5563999796345";
   const BASE_MSG = "Olá, Equipagri! Gostaria de consultar uma peça.";
 
-  // Links de WhatsApp com mensagem pronta (com nome da peça quando houver)
+  // Link de WhatsApp com mensagem pronta (com nome da peça quando houver)
   document.querySelectorAll("[data-wa]").forEach((a) => {
     const item = a.dataset.item;
     const msg = item
