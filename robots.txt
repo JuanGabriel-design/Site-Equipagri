@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://site-equipagri.vercel.app/sitemap.xml
+Sitemap: https://equipagri.com.br/sitemap.xml
