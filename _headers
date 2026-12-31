@@ -1,0 +1,5 @@
+# Lido pela Cloudflare. O endereço provisório não entra no Google; só o domínio oficial.
+https://:projeto.pages.dev/*
+  X-Robots-Tag: noindex
+https://:versao.:projeto.pages.dev/*
+  X-Robots-Tag: noindex

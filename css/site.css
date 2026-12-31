@@ -443,3 +443,8 @@ figure { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0ms !important; }
 }
+
+/* ---------- Página não encontrada (404.html) ---------- */
+.erro h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); color: var(--blue); }
+.erro p { max-width: 36rem; margin: var(--s4) 0 var(--s5); }
+.erro__acoes { display: flex; flex-wrap: wrap; gap: var(--s4); }
