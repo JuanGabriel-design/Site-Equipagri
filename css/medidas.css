@@ -1,0 +1,75 @@
+/* Aviso de medição, padrão Vértice. As cores vêm de clientes/<cliente>.json */
+.aviso-medicao {
+  --fundo: #0B2547;
+  --texto: #FFFFFF;
+  --botao: #F07824;
+  --texto-botao: #0B2547;
+  position: fixed;
+  z-index: 90;
+  right: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  left: 16px;
+  display: grid;
+  gap: 16px;
+  max-width: 460px;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid color-mix(in srgb, var(--texto) 22%, transparent);
+  border-radius: 14px;
+  background: var(--fundo);
+  color: var(--texto);
+  box-shadow: 0 12px 36px rgb(0 0 0 / .32);
+  font-size: 1rem;
+  line-height: 1.45;
+  text-align: left;
+}
+.aviso-medicao p {
+  margin: 0;
+  max-width: none;
+  color: inherit;
+  font-size: inherit;
+}
+.aviso-medicao strong {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+.aviso-medicao a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.aviso-medicao div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.aviso-medicao button {
+  min-height: 48px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--botao);
+  color: var(--texto-botao);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.aviso-medicao :focus-visible {
+  outline: 3px solid var(--texto);
+  outline-offset: 2px;
+}
+
+/* Página de privacidade */
+.texto-privacidade {
+  max-width: 44rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  text-align: left;
+}
+.texto-privacidade h1 { margin: 0 0 1.25rem; text-align: left; }
+.texto-privacidade h2 { margin: 2.25rem 0 .5rem; font-size: 1.35rem; line-height: 1.25; text-align: left; text-transform: none; }
+.texto-privacidade p { max-width: none; margin: 0 0 1rem; text-align: left; }
+.texto-privacidade hr { margin: 3rem 0; border: 0; border-top: 1px solid currentColor; opacity: .25; }
+.texto-privacidade button { min-height: 48px; cursor: pointer; }
+.texto-privacidade [hidden] { display: none; }
